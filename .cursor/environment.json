@@ -5,5 +5,5 @@
     "dockerfile": "Dockerfile",
     "context": "."
   },
-  "install": "poetry env use python3.10 && poetry install"
+  "install": "export PATH=\"$HOME/.local/bin:$PATH\" && poetry env use python3.10 && poetry install"
 }
