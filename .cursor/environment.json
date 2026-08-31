@@ -1,0 +1,9 @@
+{
+  "name": "CinemAIRecommender",
+  "user": "ubuntu",
+  "build": {
+    "dockerfile": "Dockerfile",
+    "context": "."
+  },
+  "install": "poetry env use python3.10 && poetry install"
+}
